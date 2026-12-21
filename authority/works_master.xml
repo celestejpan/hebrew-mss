@@ -435,7 +435,9 @@ tab<TEI xmlns="http://www.tei-c.org/ns/1.0">
                <title type="variant">כתאב אלכאפי נהו כתאב אלמרשד</title>
                <ref target="MS_Huntington_248-item1"/>
                <!-- ../../hebrew-mss/collections/MS_Huntington_248.xml#MS_Huntington_248-item1 -->
-               <textLang mainLang="jrb"/>
+               <ref target="MS_Pococke_229-item1"/>
+               <!-- ../../hebrew-mss/collections/MS_Pococke_229.xml#MS_Pococke_229-item1 -->
+               <textLang mainLang="jrb" otherLangs="he"/>
             </bibl>
             <bibl xml:id="work_3345">
                <title type="uniform">Sefer Sod Adonai Lireʾav</title>

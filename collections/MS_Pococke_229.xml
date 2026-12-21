@@ -38,7 +38,7 @@
                         </addrLine>
                     </address>
                 </pubPlace>
-                <idno type="msID">MS_Poc_229</idno>
+                <idno type="msID">MS_Pococke_229</idno>
                 <idno type="catalogue">Hebrew</idno>
             </publicationStmt>
             <sourceDesc>
@@ -49,7 +49,7 @@
                         <settlement>Oxford</settlement>
                         <institution>Oxford University</institution>
                         <repository>Bodleian Library</repository>
-                        <collection>Oriental Manuscripts Pococke Collection</collection>
+                        <collection>Pococke Collection</collection>
                         <idno>MS. Pococke 229</idno>
                         <altIdentifier type="other">
                             <idno type="Neubauer">1525</idno>
@@ -62,62 +62,109 @@
                         </altIdentifier>
                     </msIdentifier>
                     <msContents>
-                        <summary/>
-                        <msItem n="1" xml:id="MS_Poc_229_a">
-                            <locus>ff. 1v-205v</locus>
+                        <summary>Tanḥum of Jerusalem's <hi rend="italic">Al Murshid al-kafi</hi>
+                            ('The Sufficient Guide')</summary>
+                        <msItem n="1">
+                            <title xml:lang="he-Latn-x-lc" key="work_3346">Al-Murshid al-kafi </title>
+                            <title xml:lang="he" key="work_3346">אלמרשד אלכאפי</title>
+                            <title key="work_3346">The Sufficient Guide</title>
                             <author>
                                 <persName ref="http://viaf.org/viaf/59877351" key="person_67929844"
                                     >Tanḥum ben Joseph, of Jerusalem, -1291 </persName>
-                                <persName xml:lang="he"> תנחום בן יוסף, הירושלמי</persName>
+                                <persName xml:lang="he">תנחום בן יוסף, הירושלמי</persName>
                             </author>
-                            <title>Al-Murshid al-kafi </title>
-                            <title xml:lang="he">אלמרשד אלכאפי</title>
-                            <note>Lexicon to Maimonides' Mishneh Torah</note>
-                            <colophon>Colophon on fol. XXX: <foreign xml:lang="he">"וכתבה לנפסה ...
-                                    מוסי אבן עבד אלמחסאן ס"ט ... תלת ועשרין פי שבט שנת אתש"פ לשטרות
-                                    במדינת צובה דעל נהר קוקיון מותבה"</foreign>.</colophon>
-                            <textLang mainLang="he">Hebrew</textLang>
+                            <note>A lexicon arranged in alphabetical order, explaining the
+                                etymologies and meanings of difficult words found in Maimonides' <hi
+                                    rend="italic">Mishneh Torah</hi>, and of some of those found in
+                                the <hi rend="italic">Mishnah</hi>.</note>
+                            <note>This manuscript is a partial copy, containing lexical entries from
+                                the beginning of the letter <hi rend="italic">pe</hi> (<foreign
+                                    xml:lang="he">פ</foreign>) until the end.</note>
+                            <note>The scribal colophon on <locus>f. 203v</locus> is followed by a
+                                short poem of five lines by the author (<locus>f.
+                                204r</locus>).</note>
+                            <note>On <locus>f. 204r</locus>, in a hand different from that of the
+                                scribe, a list of 24 rearrangements of the letters in the word
+                                'Elohim' (<foreign xml:lang="he">אלהים</foreign>) while keeping the
+                                first letter in position, then a partial version of the same list
+                                (without the final line) in a slightly different order. On the front
+                                and back flyleaves (<locus>ff. 1r-v, 205r</locus>), simple doodles,
+                                calculations and list of debtors in Judeo-Arabic (<locus>f.
+                                    1v</locus>) by later owners.</note>
+                            <textLang mainLang="jrb" otherLangs="he">Judeo-Arabic, Hebrew</textLang>
                         </msItem>
                     </msContents>
                     <physDesc>
                         <objectDesc form="codex">
                             <supportDesc material="chart">
-                                <support>paper <watermark/>
-                                </support>
-                                <extent>ff. 205 </extent>
-                                <foliation>Foliation in Arabic numerals.</foliation>
+                                <support>paper </support>
+                                <extent n="205">ff. 205 <dimensions type="leaf" unit="mm">
+                                        <height>210</height>
+                                        <width>155</width>
+                                    </dimensions></extent>
                             </supportDesc>
                         </objectDesc>
                         <handDesc>
-                            <summary>Oriental semi-cursive script. </summary>
-                            <handNote scope="sole" script="oriental" rend="semi-cursive"/>
+                            <summary>Oriental semi-cursive script</summary>
+                            <handNote><p>The headwords themselves are in Oriental square script.</p>
+                                <p>Copied by <persName key="person_7130">Musa ibn ʿAbd el-Muḥsin
+                                            <foreign xml:lang="he">מוסי אבן עבד
+                                        אלמחסן</foreign></persName> for his own use. The same scribe
+                                    probably also wrote the marginal additions in <idno>MS Pococke
+                                        216</idno>, in a slightly less formal semi-cursive
+                                    script.</p></handNote>
                         </handDesc>
+                        <bindingDesc>
+                            <p>Envelope-style binding; dark brown fine-grained leather over thin
+                                pasteboards. Blind-tooled decorative frames around right and left
+                                boards, as well as central rosettes on both boards. Marbled paper
+                                lining the inside of the flap. Pococke shelfmark and ‘R. TANCHUM.’
+                                is gold-tooled on the spine.</p>
+                            <condition>Only the original leather covering the right and left boards
+                                has been preserved. These two pieces have been glued on top of a
+                                later replacement cover for the codex, made from smooth, light brown
+                                leather with only very simple blind-tooled decoration along the
+                                edges of the boards.</condition>
+                        </bindingDesc>
                     </physDesc>
                     <history>
                         <origin>
                             <origPlace>Aleppo (Syria)</origPlace>
                             <origDate when="1469" calendar="Gregorian">1469</origDate>
                         </origin>
-                        <provenance/>
-                        <acquisition>Edward Pococke's collection of oriental MSS (mostly Armenian,
-                            Hebrew and Arabic) was purchased by the Library for £800 in 1692 (see
-                                <hi rend="italic">Summary Catalogue</hi>, vol. II, p.
+                        <provenance>
+                            <p>On <locus>f. 1r</locus>, an ownership inscription by <persName
+                                    key="person_7132">Shmuʾel Levi b. Elʿazar <foreign xml:lang="he"
+                                        >שמואל לוי בר׳ אלעזר</foreign></persName>.</p>
+                            <p>On <locus>f. 204v</locus>, an ownership inscription by
+                                    <persName>Yaʿakov b. Yitsḥaḳ al-Garmi <foreign xml:lang="he"
+                                        >יעקב בן ר׳ יצחק אלגרמי</foreign> (?)</persName>.</p>
+                            <p>On <locus>f. 2r</locus>, the signature of <persName
+                                    key="person_34684157">Robert Huntington</persName>, from whom
+                                    <persName key="person_7052">Edward Pococke</persName> acquired
+                                the manuscript.</p>
+                        </provenance>
+                        <acquisition><persName ref="https://viaf.org/en/viaf/41849535">Edward
+                                Pococke</persName>'s <date calendar="#Gregorian">(1604-1691)</date>
+                            collection of oriental MSS (mostly Armenian, Hebrew and Arabic) was
+                            purchased by the Library for £800 in <date calendar="#Gregorian"
+                                >1692</date> (see Summary Catalogue, vol. II, p.
                             1008).</acquisition>
                     </history>
                     <additional>
                         <adminInfo>
                             <recordHist>
-                                <source> Manuscript description based on <bibl>Catalogue of the
+                                <source> Manuscript description based on <title>Catalogue of the
                                         Hebrew Manuscripts in the Bodleian Library, vol. I, by Adolf
-                                        Neubauer, Oxford 1886, </bibl>
+                                        Neubauer, Oxford 1886, </title>
                                     <ref facs="bej0304.jpg"
                                         target="https://babel.hathitrust.org/cgi/pt?id=mdp.39015034251762&amp;seq=316"
-                                        >No. 1525</ref>, <bibl>Catalogue of the Hebrew manuscripts
+                                        >No. 1525</ref>, <title>Catalogue of the Hebrew manuscripts
                                         in the Bodleian Library; Supplement of Addenda and
                                         Corrigenda to Vol. I <ref facs="beo0183.jpg"
                                             target="https://babel.hathitrust.org/cgi/pt?id=uva.x002588168&amp;seq=183"
                                             >No. 1525. </ref>
-                                    </bibl> and on the data of the <ref
+                                    </title> and on the data of the <ref
                                         target="http://aleph.nli.org.il:80/F/?func=direct&amp;doc_number=000093981&amp;local_base=NNLMSS"
                                         >Institute of Microfilmed Hebrew Manuscripts</ref>, National
                                     Library of Israel with additional enhancements by the
@@ -144,6 +191,8 @@
                             <bibl>
                                 <idno n="MSS R.R. Film No." type="microfilm">F 16893</idno>
                             </bibl>
+                            <bibl>                        <idno n="S.F. Or" type="microfilm"
+                                    >870</idno>                     </bibl>
                         </surrogates>
                         <listBibl>
                             <bibl>Neubauer, Adolf, <hi rend="italic">Catalogue of the Hebrew
@@ -208,9 +257,6 @@
                 <name type="person">Zsofia Buda</name> created this file</change>
         </revisionDesc>
     </teiHeader>
-    <facsimile>
-        <graphic url=""/>
-    </facsimile>
     <text>
         <body>
             <p>
